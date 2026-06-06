@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+      "Auto scroll up" mark: a bold upward arrow with a motion trail beneath it,
+      evoking a swipe-up that advances to the next reel/short. Everything lives
+      inside the adaptive-icon safe zone (centred, within ~66dp of centre 54,54)
+      so it never gets clipped by round / squircle masks.
+    -->
+
+    <!-- Upward arrow head (chevron). -->
+    <path
+        android:pathData="M36,48 L54,30 L72,48"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Arrow stem. -->
+    <path
+        android:pathData="M54,42 L54,66"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="10"
+        android:strokeLineCap="round" />
+
+    <!-- Motion trail: two fading speed lines below the arrow (content rising). -->
+    <path
+        android:pathData="M43,75 L65,75"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.7"
+        android:strokeWidth="8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M48,84 L60,84"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.4"
+        android:strokeWidth="8"
+        android:strokeLineCap="round" />
+</vector>

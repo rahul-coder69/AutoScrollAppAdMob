@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoScroll</string>
+    <string name="accessibility_description">AutoScroll watches the video progress bar in YouTube, Instagram and Facebook and automatically swipes to the next reel when it reaches your trigger point.</string>
+    <string name="floating_notification_channel">AutoScroll Floating Button</string>
+    <string name="floating_notification_title">AutoScroll is running</string>
+    <string name="floating_notification_text">Tap the bubble to skip to the next reel. Long-press to pause or resume auto-scroll.</string>
+</resources>
